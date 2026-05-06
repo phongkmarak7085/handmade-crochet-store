@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home page</title>
+    <link rel="stylesheet" href="./style.css"/>
+    <script src="./script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h1>&#128722; Jakrimchi Handmade Crochet Store</h1>
+    <p id="userDisplay">
+        Welcome where you can buy my handmade Crochet product at reasonable price.
+    </p>
+</header>
+
+<hr/>
+
+<nav>
+    <a href="javascript:void(0)" onclick="showSection('products')">Home</a>
+    <a href="javascript:void(0)" onclick="showSection('cartSection')">
+    Cart (<span id="cartCount">0</span>)
+</a>
+    <a href="./contact.html">Contact Me</a>
+</nav>
+
+<div class="container">
+
+    <!-- PRODUCTS -->
+    <div id="products">
+        <h2>Products</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <img src="./Image/Sweater 2500.jpg" alt="Sweater"/>
+                <h3>Sweater</h3>
+                <p>&#8377; 2500</p>
+                <button onclick="addToCart('Sweater', 2500)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="./Image/scarf.jpg" alt="Scarf"/>
+                <h3>Scarf</h3>
+                <p>&#8377; 450</p>
+                <button onclick="addToCart('Scarf (Design 1)', 450)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="./Image/Purse.jpg" alt="Purse"/>
+                <h3>Purse</h3>
+                <p>&#8377; 250</p>
+                <button onclick="addToCart('Purse', 250)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="./Image/Scarf 1.jpg" alt="Scarf design 2"/>
+                <h3>Scarf</h3>
+                <p>&#8377; 450</p>
+                <button onclick="addToCart('Scarf (Design 2)', 450)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="./Image/mobile bag.jpg" alt="Mobile Bag"/>
+                <h3>Mobile Bag</h3>
+                <p>&#8377; 300</p>
+                <button onclick="addToCart('Mobile Bag (Design 1)', 300)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="./Image/Mobile Bag 2.jpg" alt="Mobile Bag 2"/>
+                <h3>Mobile Bag</h3>
+                <p>&#8377; 300</p>
+                <button onclick="addToCart('Mobile Bag (Design 2)', 300)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="./Image/BibleCover 2.jpg" alt="Bible Cover"/>
+                <h3>Bible Cover</h3>
+                <p>&#8377; 200</p>
+                <button onclick="addToCart('Bible Cover (Design 1)', 200)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="./Image/Bible Cover.jpg" alt="Bible Cover 2"/>
+                <h3>Bible Cover</h3>
+                <p>&#8377; 200</p>
+                <button onclick="addToCart('Bible Cover (Design 2)', 200)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="./Image/Bible Cover 3.jpg" alt="Bible Cover 3"/>
+                <h3>Bible Cover</h3>
+                <p>&#8377; 200</p>
+                <button onclick="addToCart('Bible Cover (Design 3)', 200)">Add to Cart</button>
+            </div>
+
+            <div class="card">
+                <img src="./Image/Baby Shoe.jpg" alt="Baby Shoe"/>
+                <h3>Baby Shoe<br>(2–4 years)</h3>
+                <p>&#8377; 350</p>
+                <button onclick="addToCart('Baby Shoe', 350)">Add to Cart</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- CART -->
+    <div id="cartSection" class="card hidden">
+        <h2>Shopping Cart</h2>
+        <ul id="cartItems"></ul>
+        <p>Total: &#8377;<span id="total">0</span></p>
+        <button onclick="showPayment()">Proceed to Payment</button>
+    </div>
+
+    <div id="payment" class="card hidden">
+    <h2>Checkout</h2>
+
+    <input type="text" id="custName" placeholder="Your Name"><br><br>
+    <input type="text" id="custPhone" placeholder="Phone Number"><br><br>
+    <textarea id="custAddress" placeholder="Address"></textarea><br><br>
+
+    <h3>UPI Payment</h3>
+    <p>UPI ID: 6009361664@pytes</p>
+
+    <img src="./Image/Qr.jpg" alt="QR Code"/>
+
+    <br><br>
+    <button onclick="confirmOrder()">Confirm Order</button>
+</div>
+
+</div>
+
+</body>
+</html>
